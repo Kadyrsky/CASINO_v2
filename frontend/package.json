@@ -27,7 +27,7 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vite-plugin-solid": "^2.11.14",
+    "vite-plugin-solid": "^2.11.17",
     "vite-plus": "1.4.0"
   },
   "overrides": {
